@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم مذاق اسامه</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Cairo', sans-serif;
+            background: #fafafa;
+            color: #222;
+        }
+        
+        header {
+            background: #d35400;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        header h1 {
+            margin: 0;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .hero {
+            background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200') center/cover;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 4px black;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 40px;
+        }
+        
+        .section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        
+        .card h3 {
+            margin: 10px 0 5px;
+        }
+        
+        .card p {
+            margin: 0 0 10px;
+            color: #777;
+        }
+        
+        .card .price {
+            background: #d35400;
+            color: white;
+            padding: 5px;
+            font-weight: bold;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        
+        .gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        form input,
+        form textarea,
+        form select,
+        form button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+        
+        form button {
+            background: #d35400;
+            color: white;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: #fff;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <h1>مطعم مذاق اسامه</h1>
+        <nav>
+            <a href="#menu">القائمة</a>
+            <a href="#gallery">الصور</a>
+            <a href="#reserve">الحجز</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <!-- الترحيب -->
+    <section class="hero">
+        <h2>أهلاً بكم في مطعم مذاق اسامه<br>أشهى المأكولات العربية والعالمية</h2>
+    </section>
+
+    <!-- قائمة الطعام -->
+    <section id="menu" class="section">
+        <h2>قائمة الطعام</h2>
+        <div class="menu">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800" alt="كبسة">
+                <h3>كبسة لحم</h3>
+                <p>أرز بسمتي فاخر مع لحم طري وتوابل شرقية</p>
+                <div class="price">2000ريال</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/dd/e4/ea/dde4eaaab0fc2dc3c52af9e733559080.jpg" alt="مندي">
+                <h3>مندي دجاج</h3>
+                <p>دجاج متبل يقدم مع أرز بالبهارات</p>
+                <div class="price">1500ريال</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a6/2e/f3/a62ef31ba4ae0e403f683660c13d74eb.jpg" alt="مشاوي">
+                <h3>مشاوي مشكلة</h3>
+                <p>تشكيلة كباب ولحم مشوي مع صوص خاص</p>
+                <div class="price">2000ريال</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section id="gallery" class="section">
+        <h2>معرض الصور</h2>
+        <div class="gallery">
+            <img src="https://i.pinimg.com/736x/61/32/b8/6132b8f01ba258057eab4b949273a509.jpg" alt="كباب">
+            <img src="https://i.pinimg.com/736x/09/fd/c3/09fdc36a5b12c69340180b18b22e7f68.jpg" alt="براست">
+            <img src="https://i.pinimg.com/1200x/15/30/e4/1530e4c9cc16b1777092a1e358c62de7.jpg" alt="سمك">
+            <img src="https://i.pinimg.com/736x/ca/ff/1d/caff1d3607d27d2cefa4e66a95bcd2d2.jpg" alt="">
+            <img src="https://i.pinimg.com/736x/b2/f3/69/b2f369286e98dcecedab6988d2a5bda3.jpg" alt="كبسة">
+            <img src="https://i.pinimg.com/1200x/99/47/15/9947158c7793066ce5ac23cb60f30c5a.jpg" alt="">
+            <img src="https://i.pinimg.com/736x/c0/69/b7/c069b78c14db59bc03b449be4c7114c1.jpg" alt="">
+            <img src="https://i.pinimg.com/736x/12/67/0c/12670c3d861cbf8d1a74e000cb0483d3.jpg" alt="">
+
+        </div>
+    </section>
+
+    <!-- الحجز -->
+    <section id="reserve" class="section">
+        <h2>احجز طاولتك</h2>
+        <form onsubmit="event.preventDefault(); alert('تم استلام الحجز (تجريبي)');">
+            <input type="text" placeholder="الاسم" required>
+            <input type="tel" placeholder="رقم الهاتف" required>
+            <select>
+        <option>1 شخص</option>
+        <option>2 شخص</option>
+        <option>3 أشخاص</option>
+        <option>4 أشخاص</option>
+        <option>5+ أشخاص</option>
+      </select>
+            <input type="datetime-local" required>
+            <textarea rows="3" placeholder="ملاحظات"></textarea>
+            <button type="submit">إرسال الحجز</button>
+        </form>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section id="contact" class="section">
+        <h2>تواصل معنا</h2>
+        <p><strong>📍 العنوان:</strong>شارع المطاعم،مجهول</p>
+        <p><strong>📞 الهاتف:</strong> 730504</p>
+        <p><strong>⏰ ساعات العمل:</strong> 24ساعه</p>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
